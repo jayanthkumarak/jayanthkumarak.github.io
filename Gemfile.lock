@@ -1,5 +1,7 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/5b5b4a8a-3b86-4478-ad2a-ea850c970a1d/c1930f1c-8f2e-4345-9239-a1dead4e8962/
+  remote: https://patch.socket.dev/patch-registry/gem/fda580e5-1e0a-4f27-a2e6-04a3b5285a1f/d7d932d2-ef86-489e-9323-8bbbb984894b/
   specs:
     activesupport (6.0.4)
       concurrent-ruby (~> 1.0, >= 1.0.2)
@@ -255,7 +257,9 @@ DEPENDENCIES
   github-pages
   jekyll-feed (~> 0.12)
   jekyll-octicons
+  kramdown (= 1.17.0)!
   minima (~> 2.5)
+  nokogiri (= 1.13.3)!
   tzinfo (~> 1.2)
   tzinfo-data
   wdm (~> 0.1.1)

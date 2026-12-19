@@ -30,3 +30,6 @@ gem "wdm", "~> 0.1.1", :install_if => Gem.win_platform?
 
 gem "faraday", "< 1.0"
 
+
+gem "kramdown", "1.17.0", source: "https://patch.socket.dev/patch-registry/gem/5b5b4a8a-3b86-4478-ad2a-ea850c970a1d/c1930f1c-8f2e-4345-9239-a1dead4e8962/", require: false # added by socket-patch (transitive dependency)
+gem "nokogiri", "1.13.3", source: "https://patch.socket.dev/patch-registry/gem/fda580e5-1e0a-4f27-a2e6-04a3b5285a1f/d7d932d2-ef86-489e-9323-8bbbb984894b/", require: false # added by socket-patch (transitive dependency)
